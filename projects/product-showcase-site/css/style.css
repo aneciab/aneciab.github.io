@@ -2,20 +2,57 @@
 *{
     box-sizing: border-box;
 } 
-body{
+body {
     margin: 0px;
     font-family: "Matemasie", sans-serif;
     font-size: x-large;
+    color: #4e0a3c;
+}
+ .btn {
+    border: 1px solid #4077f7;
+    border-radius: 10px;
+    padding: 12px 24px;
+    text-decoration: none;
+    display: inline-block;
+    background-color: #681373;
+    color: #ee8a71;
+ }
+ a.btn.alt {
+    background-color: rgb(144, 144, 255);
+    border-color: #321b2c;
+    color: #1f4cbc;
+ }
+
+ .btn:hover {
+    background-color: #300c50;
+    border-color: #e29d1c;
+    color: #82a3f5;
+ }
+ a.btn.alt:hover {
+    background-color:#c496ff;
+    color: #365dc2;
+ }
+
+header {
+    background-color: rgb(244, 255, 33);
+    padding: 12px;
+    text-align: center;
+    font-size: larger;
+}
+
+h1 a {
+    color: #600247;
 }
 h1 {
-    color: rgb(0, 0, 0);
+    color: rgb(67, 15, 75);
     padding: 0px 24px;
-    text-align: center;
+    text-align: left;
 }
 h2 {
     padding: 0px 0px;
     text-align: center;
     font-size: x-large;
+    color: #5e3b7d;
 }
 .cheerios {
     width: 80%;
@@ -25,8 +62,7 @@ h2 {
 }
 .bg {
     background-color: rgb(244, 255, 33);
-    color: rgb(0, 0, 0);
-    padding: 24px 0px;
+    padding: 24px 25px;
 }
 .honeynut-cheerios h2{
     width: 80%;
@@ -40,4 +76,24 @@ h2 {
 }
 .bg1 h2{
     font-size: larger;
+}
+.frosted-cheerios {
+    width: 80%;
+    max-width: 500px;
+    margin-left: 30px; 
+    margin-right: auto; 
+}
+.bg2 {
+    background-color: rgb(101, 165, 234);
+    padding: 24px 25px;
+}
+.strawberry-cheerios {
+    width: 80%;
+    max-width: 500px;
+    margin-left: 30px; 
+    margin-right: auto; 
+}
+.bg3 {
+    background-color: deeppink;
+    padding: 24px 25px;
 }
