@@ -1,0 +1,14 @@
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0px;
+    font-family: sans-serif;
+}
+img {
+    width: 80%;
+    object-fit: cover;
+}
+.purple-wide {
+    display: inline-block;
+}
