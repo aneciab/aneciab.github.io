@@ -1,0 +1,84 @@
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0px;
+    font-family: sans-serif;
+}
+img {
+    width: 100%;
+    object-fit: cover;
+}
+.abstract1 {
+    width: 500px;
+    margin:24px;
+    vertical-align: top;
+    display: inline-block;
+}
+.abstract2 {
+    width: 500px;
+    margin:24px;
+    vertical-align: top;
+    display: inline-block;
+}
+.trippypattern1 {
+    width: 500px;
+    margin:24px;
+    vertical-align: top;
+    display: inline-block;
+}
+.trippypattern2 {
+    width: 500px;
+    margin:24px;
+    vertical-align: top;
+    display: inline-block;
+}
+.greengalaxy1 {
+    width: 500px;
+    margin:24px;
+    vertical-align: top;
+    display: inline-block;
+}
+.greengalaxy2 {
+    width: 500px;
+    margin:24px;
+    vertical-align: top;
+    display: inline-block;
+}
+.jellyfish {
+  width: 380px;
+    margin:10px;
+    vertical-align: top;
+    display: inline-block;
+}
+.water {
+    width: 400px;
+    margin:4px;
+    vertical-align: top;
+    display: inline-block;
+
+}
+.flower {
+    width: 300px;
+    margin:24px;
+    vertical-align: top;
+    display: inline-block;
+}
+.sky {
+    width: 350px;
+    margin:24px;
+    vertical-align: top;
+    display: inline-block;
+}
+.texture {
+    width: 400px;
+    margin:24px;
+    vertical-align: top;
+    display: inline-block;
+}
+.glossy {
+    width: 300px;
+    margin:24px;
+    vertical-align: top;
+    display: inline-block;
+}

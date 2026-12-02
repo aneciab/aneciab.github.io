@@ -9,3 +9,19 @@ img {
     width: 100%;
     object-fit: cover;
 }
+.horizontal-masonry-gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+.horizontal-masonry-gallery img {
+    height: 250px;
+    flex: 1;
+}
+.vertical-masonry-gallery {
+    columns: 3 auto;
+    column-gap: 24px;
+}
+.vertical-masonry-gallery img {
+    margin-bottom: 24px;
+}
