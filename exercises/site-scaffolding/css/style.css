@@ -1,0 +1,38 @@
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0px;
+    font-family: sans-serif;
+}
+img {
+    width: 100%;
+    object-fit: cover;
+}
+#navbar {
+    background: linear-gradient(to bottom, rgb(216, 62, 157), #e485ff);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0px;
+    
+}
+#navbar .cta-button {
+    background-color: white;
+    color: rgb(230, 102, 252);
+    border-radius: 36px;
+    padding: 16px 24px;
+    font-size: 20px;
+    font-weight: bold;
+    min-width: 150px;
+    text-align: center;
+    margin-right: 24px;
+}
+#title {
+     width: 600px;
+    margin: 48px auto;
+    font-size: 24px;
+    text-align: center;
+
+}
