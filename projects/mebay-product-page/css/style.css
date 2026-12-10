@@ -71,7 +71,14 @@ header {
     background-color: transparent;
 }
 
-.featured image {
-    width: 250px;
-    order: 2;
+.featured {
+    width: 200px;
+}
+.profilepicture {
+    background-color: rgba(223, 209, 209, 0.979);
+    border: 2px solid rgba(223, 209, 209, 0.979);
+    margin-bottom: 10px;
+    height: 100px;
+    border-radius: 20px;
+    display: inline-flex;
 }
