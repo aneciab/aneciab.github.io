@@ -23,7 +23,6 @@ header {
 #thumbnails {
     width: 80px;
     flex: 1;
-    order: 1;
 }
 
 .m {
@@ -45,6 +44,7 @@ header {
 .y {
     color: rgb(147, 197, 48);
 }
+
 
 .thumbnail-layout {
     background-color: rgba(223, 209, 209, 0.979);
@@ -71,7 +71,7 @@ header {
     background-color: transparent;
 }
 
-#featured image {
+.featured image {
     width: 250px;
     order: 2;
 }

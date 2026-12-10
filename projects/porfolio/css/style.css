@@ -1,0 +1,95 @@
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0px;
+    font-family: sans-serif;
+}
+img {
+    width: 100%;
+    object-fit: cover;
+}
+nav a {
+    color: #21315b;
+    text-decoration: none;
+    margin: 0px 10px;
+}
+.btn {
+    background-color: white;
+    border: 0.5px solid black;
+    padding: 12px 24px;
+    display: inline-block;
+    box-shadow: 2px 2px 5px #1115;
+    text-decoration: none;
+    color: #111;
+    transition: box-shadow 0.5s;
+}
+.sc {
+    max-width: 1080px;
+    margin: 0px auto;
+}
+.hero {
+    background-image: url("../images/urban-hi-res-3q76.jpg");
+    background-size: cover;
+    height: 35vh;
+    color: white;
+    display: flex;
+    align-items: center;
+}
+.gallerylayout {
+    display: inline-flex;
+}
+.gallery {
+   width: 400px;
+    margin:4px;
+    vertical-align: top;
+    display: inline-flex;
+}
+.gallery2 {
+    height: 400px;
+    margin:4px;
+    vertical-align: top;
+    display: inline-flex;
+}
+.gallery3 {
+     width: 400px;
+    margin:4px;
+    vertical-align: top;
+    display: inline-flex; 
+}
+.gallery4 {
+     width: 400px;
+    margin:4px;
+    vertical-align: top;
+    display: inline-flex; 
+}
+.gallery5 {
+      width: 400px;
+    margin:4px;
+    vertical-align: top;
+    display: inline-flex;
+}
+.gallery6 {
+      width: 400px;
+    margin:4px;
+    vertical-align: top;
+    display: inline-flex;
+}
+.gallery7 {
+      height: 400px;
+    margin:4px;
+    vertical-align: top;
+    display: inline-flex;
+}
+.gallery8 {
+      width: 300px;
+    margin:4px;
+    vertical-align: top;
+    display: inline-flex;
+}
+.gallery9 {
+      width: 400px;
+    margin:4px;
+    vertical-align: top;
+    display: inline-flex;
+}
